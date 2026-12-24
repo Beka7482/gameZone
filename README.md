@@ -68,7 +68,7 @@ npm.cmd --version
 dotnet --list-sdks
 
 cd $env:USERPROFILE
-git clone https://github.com/zekochka/gameZone.git
+git clone https://github.com/Beka7482/gameZone.git
 cd gameZone\backend
 
 dotnet restore
