@@ -9,7 +9,7 @@ GameZone — компьютерлік клубтағы ойын компьюте
 - **Бекзат** — Project Manager және Frontend.
 - **Ескендір** — Backend және DevOps.
 
-## Жоспарланған технологиялар
+## Жоспарланған технологиялары
 
 Angular, TypeScript, ASP.NET Core Web API, EF Core және SQLite. Сайтты әзірлеу әлі басталған жоқ.
 
